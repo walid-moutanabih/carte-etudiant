@@ -17,10 +17,10 @@ export default function App() {
       
       <View style={styles.info}>
         <Text style={styles.label}>
-          Nom : <Text style={styles.value}>El Asmar</Text>
+          Nom : <Text style={styles.value}>Moutanabih</Text>
         </Text>
         <Text style={styles.label}>
-          Prénom : <Text style={styles.value}>Sara</Text>
+          Prénom : <Text style={styles.value}>Walid</Text>
         </Text>
         <Text style={styles.label}>
           Année universitaire : <Text style={styles.value}>2025 / 2026</Text>
